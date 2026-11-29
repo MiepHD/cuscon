@@ -2,26 +2,6 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
-    <item drawable="af_file_manager" name="AF File Manager"/>
-    <item drawable="aster_mail" name="Aster Mail"/>
-    <item drawable="ayugram" name="AyuGram"/>
-    <item drawable="bambu_handy" name="Bambu Handy"/>
-    <item drawable="capacities" name="Capacities"/>
-    <item drawable="digital_wellbeing" name="Cyfrowa równowaga"/>
-    <item drawable="empik" name="Empik"/>
-    <item drawable="f_droid" name="F-Droid"/>
-    <item drawable="glasgow_live" name="Glasgow Live"/>
-    <item drawable="huawei_audio_connect" name="HUAWEI Audio Connect"/>
-    <item drawable="kahon" name="Kahon"/>
-    <item drawable="korgnote" name="KorgNote"/>
-    <item drawable="meine_apotheke" name="Meine Apotheke"/>
-    <item drawable="silentsuite" name="SilentSuite"/>
-    <item drawable="sky_news" name="Sky News"/>
-    <item drawable="splashtop_sos" name="Splashtop SOS"/>
-    <item drawable="supernova" name="Supernova"/>
-    <item drawable="supernova_settings" name="Supernova Settings"/>
-    <item drawable="x" name="X"/>
-    <item drawable="yale_home" name="Yale Home"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>

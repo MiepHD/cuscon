@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="256"
+   height="256"
+   viewBox="0 0 256 256"
+   sodipodi:docname="morsetrainer.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient15"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#d11c74;stop-opacity:1;"
+         offset="0"
+         id="stop15" />
+      <stop
+         style="stop-color:#a52865;stop-opacity:1;"
+         offset="1"
+         id="stop16" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient15"
+       id="linearGradient16"
+       x1="111.01153"
+       y1="108.87325"
+       x2="210.49615"
+       y2="208.35788"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.803091"
+     inkscape:cx="123.2737"
+     inkscape:cy="102.72808"
+     inkscape:window-width="2560"
+     inkscape:window-height="1366"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <path
+       id="path15"
+       style="opacity:1;fill:url(#linearGradient16);fill-opacity:1;stroke:#000000;stroke-width:6;stroke-linejoin:round"
+       d="m 209.24038,27.048986 c -17.14696,0.177889 -47.63065,8.11391 -83.63414,22.737174 -60.902951,24.736497 -114.399913,60.02158 -112.558073,83.23649 1.84184,23.21492 -0.04768,47.59023 57.638839,69.94625 57.686504,22.35603 128.270054,33.39177 146.760954,20.4962 18.4909,-12.89556 24.95391,-47.99243 25.47741,-90.39136 0.52349,-42.398896 -1.26324,-89.726393 -21.27376,-103.5771 -2.46242,-1.704422 -6.69557,-2.506951 -12.41123,-2.447654 z M 104.13509,67.79755 h 21.4038 v 42.80376 h 21.4038 V 67.79755 h 21.4038 v 42.80376 h 21.4038 v 85.60751 h -42.8076 v -42.80376 h -21.4038 v -21.40188 h -21.4038 z" />
+  </g>
+</svg>

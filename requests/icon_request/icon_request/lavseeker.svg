@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="256"
+   height="256"
+   viewBox="0 0 256 256"
+   sodipodi:docname="lavseeker.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#6767ff;stop-opacity:1;"
+         offset="0.49839452"
+         id="stop5" />
+      <stop
+         style="stop-color:#ff66ff;stop-opacity:1;"
+         offset="0.5"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient6"
+       x1="285.54669"
+       y1="243.65215"
+       x2="440.70309"
+       y2="53.325962"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.2098947,0,0,1.2084517,-311.34329,-51.441844)" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="false"
+     inkscape:zoom="0.56787109"
+     inkscape:cx="179.61823"
+     inkscape:cy="22.012038"
+     inkscape:window-width="2560"
+     inkscape:window-height="1366"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <path
+       id="path1"
+       style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;fill:url(#linearGradient6);stroke:#000000;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+       d="m 150.33546,13.000005 c -5.34544,5.35e-4 -9.67863,4.32856 -9.67916,9.667614 V 58.968376 123.22167 H 43.824563 c -5.18087,5.9e-4 -9.44281,4.07539 -9.66971,9.24512 0,0 -0.50181,10.40748 3.99595,21.98344 3.90756,10.05692 12.36945,21.70354 27.25573,27.99973 v 50.88243 c 5.3e-4,5.33905 4.33372,9.66708 9.67915,9.66761 H 172.6358 c 5.37231,-4.1e-4 9.71665,-4.3703 9.67916,-9.73607 L 181.9865,186.0871 c 4.40567,-1.74996 10.20202,-4.53561 15.97911,-8.79194 11.68803,-8.61129 23.89542,-24.37362 23.89542,-47.79049 V 58.968376 22.667619 c -5.3e-4,-5.339054 -4.33372,-9.667079 -9.67915,-9.667614 z m -62.181967,1.630939 c -17.99868,0 -32.51592,14.657164 -32.51592,32.479499 0,6.038846 3.14482,14.146122 4.60563,16.578442 1.46082,2.43232 23.57641,42.361915 23.57641,42.361915 l 0.005,-0.0188 c 0.84408,1.42861 2.39178,2.40038 4.16138,2.40038 1.76235,0 3.31493,-0.95782 4.16138,-2.37678 0,0 22.090467,-39.423785 23.637837,-41.906375 1.54739,-2.48259 4.88684,-10.808776 4.88684,-17.038695 C 120.03504,28.400385 106.15233,14.630994 88.153653,14.630994 Z m 71.861127,17.704289 h 42.4881 v 16.965529 h -42.4881 z m -71.861127,6.441141 c 5.09643,-1.12e-4 9.22793,4.126459 9.22781,9.216806 1e-4,5.090347 -4.13138,9.216917 -9.22781,9.216804 -5.09551,-0.0012 -9.22556,-4.127378 -9.22545,-9.216804 -1.2e-4,-5.089427 4.12994,-9.215616 9.22545,-9.216806 z m 71.861127,29.859611 h 42.4881 v 60.868685 c 0,17.06894 -7.75518,26.13368 -16.02875,32.22931 -8.27356,6.09565 -16.38556,8.006 -16.38556,8.006 -4.41936,1.01536 -7.54069,4.95895 -7.50986,9.48822 l 0.30957,44.43658 H 84.764843 v -48.07845 c -8.3e-4,-4.37522 -2.94318,-8.2046 -7.1743,-9.33717 -13.32167,-3.56527 -18.44475,-11.21304 -21.39056,-18.79473 -0.66707,-1.71683 -1.13004,-3.34978 -1.51,-4.89754 h 95.645477 c 5.34543,-5.3e-4 9.67862,-4.32855 9.67916,-9.66761 z"
+       sodipodi:nodetypes="ccccccsccccccsscccczssccscsszccccccccccccssccccccscccc" />
+  </g>
+</svg>

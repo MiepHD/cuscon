@@ -1,0 +1,339 @@
+<appmap>
+
+	<!-- Amaze -->
+	<item class="com.amaze.filemanager.ui.activities.MainActivity" name="amaze"/>
+
+	<!-- Amaze Utilities -->
+	<item class="com.amaze.fileutilities.home_page.MainActivity" name="amaze_utilities"/>
+
+	<!-- amigo -->
+	<item class="pt.oteuamigo.SplashActivity" name="amigo"/>
+
+	<!-- APKPure -->
+	<item class="com.apkpure.aegon.main.activity.FirstSeemPageActivity" name="apkpure"/>
+
+	<!-- AppGallery -->
+	<item class="com.huawei.appmarket.MainActivity" name="appgallery"/>
+
+	<!-- ATGo -->
+	<item class="pt.axians.atgo.MainActivity" name="atgo"/>
+
+	<!-- Aurora Store -->
+	<item class="com.aurora.store.ComposeActivity" name="aurora_store"/>
+
+	<!-- Bandcamp -->
+	<item class="com.bandcamp.android.view.SplashActivity" name="bandcamp"/>
+
+	<!-- Binary Eye -->
+	<item class="de.markusfisch.android.binaryeye.activity.SplashActivity" name="binary_eye"/>
+
+	<!-- Bluesky -->
+	<item class="xyz.blueskyweb.app.MainActivity" name="bluesky"/>
+
+	<!-- brutalist -->
+	<item class="com.megazord.studio.brutalistapp.MainActivity" name="brutalist"/>
+
+	<!-- Bubble -->
+	<item class="net.androgames.level.Level" name="bubble"/>
+
+	<!-- Buran -->
+	<item class="corewala.buran.ui.GemActivity" name="buran"/>
+
+	<!-- Caixadirecta -->
+	<item class="cgd.pt.caixadirectaparticulares.MainActivity" name="caixadirecta"/>
+
+	<!-- Calculator -->
+	<item class="com.simplemobiletools.calculator.activities.SplashActivity.Green" name="calculator"/>
+
+	<!-- Calculator -->
+	<item class="org.fossify.calculator.activities.SplashActivity.Green" name="calculator_1795207514844.png"/>
+
+	<!-- Calendar -->
+	<item class="com.simplemobiletools.calendar.pro.activities.SplashActivity.Orange" name="calendar"/>
+
+	<!-- Calendar -->
+	<item class="org.fossify.calendar.activities.SplashActivity.Orange" name="calendar_1795207514903.png"/>
+
+	<!-- Camera -->
+	<item class="com.mediatek.camera.CameraLauncher" name="camera"/>
+
+	<!-- Camera -->
+	<item class="org.fossify.camera.activities.SplashActivity.Green" name="camera_1795207514945.png"/>
+
+	<!-- CandyBar Dev -->
+	<item class="com.candybar.dev.activities.MainActivity" name="candybar_dev"/>
+
+	<!-- Clock -->
+	<item class="org.fossify.clock.activities.SplashActivity.Red" name="clock"/>
+
+	<!-- Collect the Cookies! -->
+	<item class="com.godot.game.GodotApp" name="collect_the_cookies_"/>
+
+	<!-- Compass -->
+	<item class="com.bobek.compass.MainActivity" name="compass"/>
+
+	<!-- Composer -->
+	<item class="apps.hyakutake.composer.MainActivity" name="composer"/>
+
+	<!-- Contacts -->
+	<item class="org.fossify.contacts.activities.SplashActivity.Orange" name="contacts"/>
+
+	<!-- CP -->
+	<item class="pt.cp.mobiapp.MainActivity" name="cp"/>
+
+	<!-- cuscon -->
+	<item class="com.froxot.cuscon.activities.MainActivity" name="cuscon"/>
+
+	<!-- Cythara -->
+	<item class="com.github.cythara.MainActivity" name="cythara"/>
+
+	<!-- DAVx⁵ -->
+	<item class="at.bitfire.davdroid.ui.AccountsActivity" name="davx⁵"/>
+
+	<!-- Delta -->
+	<item class="website.leifs.delta.activities.MainActivity" name="delta"/>
+
+	<!-- Discord -->
+	<item class="com.discord.main.MainDefault" name="discord"/>
+
+	<!-- Droid-ify -->
+	<item class="com.looker.droidify.MainActivity" name="droid_ify"/>
+
+	<!-- e-fatura -->
+	<item class="pt.gov.efatura.mobille.dev.views.LauncherActivity" name="e_fatura"/>
+
+	<!-- F-Droid -->
+	<item class="org.fdroid.IconActivity" name="f_droid"/>
+
+	<!-- Fauxx -->
+	<item class="com.fauxx.ui.MainActivity" name="fauxx"/>
+
+	<!-- Fennec -->
+	<item class="org.mozilla.fennec_fdroid.App" name="fennec"/>
+
+	<!-- File Manager -->
+	<item class="org.fossify.filemanager.activities.SplashActivity.Amber" name="file_manager"/>
+
+	<!-- Files -->
+	<item class="com.android.documentsui.LauncherActivity" name="files"/>
+
+	<!-- Firefox -->
+	<item class="org.mozilla.firefox.AppGradientMidnight" name="firefox"/>
+
+	<!-- FM Radio -->
+	<item class="com.android.fmradio.FmMainActivity" name="fm_radio"/>
+
+	<!-- FreeCell4 -->
+	<item class="org.kivy.android.PythonActivity" name="freecell4"/>
+
+	<!-- Gallery -->
+	<item class="org.fossify.gallery.activities.SplashActivity.Blue" name="gallery"/>
+
+	<!-- Graph 89 -->
+	<item class="com.graph89.emulationcore.EmulatorActivity" name="graph_89"/>
+
+	<!-- Identiconizer! -->
+	<item class="com.germainz.identiconizer.IdenticonsSettings" name="identiconizer_"/>
+
+	<!-- Jerboa -->
+	<item class="com.jerboa.MainActivity" name="jerboa"/>
+
+	<!-- K-9 Mail -->
+	<item class="net.thunderbird.app.common.MainActivity" name="k_9_mail"/>
+
+	<!-- KDE Connect -->
+	<item class="org.kde.kdeconnect.ui.MainActivity" name="kde_connect"/>
+
+	<!-- LavSeeker -->
+	<item class="org.woheller69.lavatories.activities.SplashActivity" name="lavseeker"/>
+
+	<!-- Librera FD -->
+	<item class="com.foobnix.ui2.MainTabs2" name="librera_fd"/>
+
+	<!-- Location Map Viewer -->
+	<item class="de.k3b.android.locationMapViewer.LocationMapViewer" name="location_map_viewer"/>
+
+	<!-- Maps -->
+	<item class="com.google.android.maps.MapsActivity" name="maps"/>
+
+	<!-- Markor -->
+	<item class="net.gsantner.markor.activity.MainActivity" name="markor"/>
+
+	<!-- MB WAY -->
+	<item class="pt.sibs.android.mbway.mobileui.splash.SplashActivity" name="mb_way"/>
+
+	<!-- Messaging -->
+	<item class="com.android.messaging.ui.conversationlist.ConversationListActivity" name="messaging"/>
+
+	<!-- Meteo@IPMA -->
+	<item class="pt.ipma.meteo.StartActivity" name="meteo@ipma"/>
+
+	<!-- Metiq -->
+	<item class="xyz.metiq.MainActivity" name="metiq"/>
+
+	<!-- microG Settings -->
+	<item class="org.microg.gms.ui.SettingsActivity" name="microg_settings"/>
+
+	<!-- Millennium -->
+	<item class="wit.android.bcpBankingApp.ui.activities.SlidingMenusActivity" name="millennium"/>
+
+	<!-- MorseTrainer -->
+	<item class="es.eoinrul.ecwt.MainActivity" name="morsetrainer"/>
+
+	<!-- Multi Launcher -->
+	<item class="com.github.codeworkscreativehub.mlauncher.MainActivity" name="multi_launcher"/>
+
+	<!-- MuPDF mini -->
+	<item class="com.artifex.mupdf.mini.app.LibraryActivity" name="mupdf_mini"/>
+
+	<!-- Music -->
+	<item class="com.maxfour.music.ui.activities.MainActivity" name="music"/>
+
+	<!-- myDPD -->
+	<item class="com.dpdgroup.chatbot.MainActivity" name="mydpd"/>
+
+	<!-- Neo Backup -->
+	<item class="com.machiav3lli.backup.ui.activities.NeoActivity" name="neo_backup"/>
+
+	<!-- NewPipe -->
+	<item class="org.schabi.newpipe.MainActivity" name="newpipe"/>
+
+	<!-- NordVPN -->
+	<item class="com.nordvpn.android.mobile.MainActivity" name="nordvpn"/>
+
+	<!-- Notally -->
+	<item class="com.omgodse.notally.activities.MainActivity" name="notally"/>
+
+	<!-- Notes -->
+	<item class="org.fossify.notes.activities.SplashActivity.Green" name="notes"/>
+
+	<!-- OpenMultiMaps -->
+	<item class="app.fedilab.openmaps.MainActivity" name="openmultimaps"/>
+
+	<!-- OpenTracks -->
+	<item class="de.dennisguse.opentracks.introduction.IntroductionActivity" name="opentracks"/>
+
+	<!-- Organic Maps -->
+	<item class="app.organicmaps.DownloadResourcesActivity" name="organic_maps"/>
+
+	<!-- Oriens -->
+	<item class="lab.rreedd.oriens.LocationInputActivity" name="oriens"/>
+
+	<!-- OsmAnd~ -->
+	<item class="net.osmand.plus.activities.MapActivity" name="osmand_"/>
+
+	<!-- Phone -->
+	<item class="com.android.dialer.main.impl.MainActivity" name="phone"/>
+
+	<!-- Phone -->
+	<item class="org.fossify.phone.activities.SplashActivity.Green" name="phone_1795207516589.png"/>
+
+	<!-- PixaPencil -->
+	<item class="com.therealbluepandabear.pixapencil.activities.main.MainActivity" name="pixapencil"/>
+
+	<!-- Planisphere -->
+	<item class="org.tengel.planisphere.MainActivity" name="planisphere"/>
+
+	<!-- Pocket Paint -->
+	<item class="org.catrobat.paintroid.MainActivity" name="pocket_paint"/>
+
+	<!-- Proton Mail -->
+	<item class="ch.protonmail.android.RoutingActivity" name="proton_mail"/>
+
+	<!-- Queima Segura -->
+	<item class="appinventor.ai_ralmeida2010.QueimaSeguraIV.Screen1" name="queima_segura"/>
+
+	<!-- QUIK -->
+	<item class="dev.octoshrimpy.quik.feature.main.MainActivity" name="quik"/>
+
+	<!-- Qwant -->
+	<item class="org.mozilla.reference.browser.BrowserActivity" name="qwant"/>
+
+	<!-- Red Moon -->
+	<item class="com.jmstudios.redmoon.activity.MainActivity" name="red_moon"/>
+
+	<!-- rednote -->
+	<item class="com.xingin.xhs.index.v2.IndexActivityV2" name="rednote"/>
+
+	<!-- RedReader -->
+	<item class="org.quantumbadger.redreader.activities.MainActivity" name="redreader"/>
+
+	<!-- Rowenta Robots -->
+	<item class="com.groupeseb.aspirobot.splashscreen.SplashscreenActivity" name="rowenta_robots"/>
+
+	<!-- Segurança Social -->
+	<item class="pt.segsocial.mobile.segurancasocial.MainActivity" name="seguranca_social"/>
+
+	<!-- Settings -->
+	<item class="com.android.settings.Settings" name="settings"/>
+
+	<!-- sigaApp -->
+	<item class="pt.segsocial.iies.sigaapp.prod.MainActivity" name="sigaapp"/>
+
+	<!-- Sky Map -->
+	<item class="com.google.android.stardroid.ui.MainActivity" name="sky_map"/>
+
+	<!-- SmartLife -->
+	<item class="com.smart.ThingSplashActivity" name="smartlife"/>
+
+	<!-- SMS Import / Export -->
+	<item class="com.github.tmo1.sms_ie.MainActivity" name="sms_import_export"/>
+
+	<!-- SNS 24 -->
+	<item class="pt.minsaude.spms.sns24.dev.MainActivity" name="sns_24"/>
+
+	<!-- Steam -->
+	<item class="com.valvesoftware.android.steam.community.MainActivity" name="steam"/>
+
+	<!-- Stepsy -->
+	<item class="com.nvllz.stepsy.ui.MainActivity" name="stepsy"/>
+
+	<!-- Suntimes -->
+	<item class="com.forrestguice.suntimeswidget.SuntimesLaunchActivity" name="suntimes"/>
+
+	<!-- Supernova -->
+	<item class="com.supernova.launcher.LauncherActivity" name="supernova"/>
+
+	<!-- Supernova Settings -->
+	<item class="com.supernova.launcher.SettingsLauncherAlias" name="supernova_settings"/>
+
+	<!-- Telegram -->
+	<item class="org.telegram.messenger.DefaultIcon" name="telegram"/>
+
+	<!-- Thunderbird -->
+	<item class="net.thunderbird.app.common.MainActivity" name="thunderbird"/>
+
+	<!-- Trail Sense -->
+	<item class="com.kylecorry.trail_sense.main.MainActivity" name="trail_sense"/>
+
+	<!-- Translate You -->
+	<item class="com.bnyro.translate.ui.MainActivity" name="translate_you"/>
+
+	<!-- Unblock Jam -->
+	<item class="com.vayunmathur.games.unblockjam.MainActivity" name="unblock_jam"/>
+
+	<!-- UntrackMe -->
+	<item class="app.fedilab.nitterizeme.activities.MainActivity" name="untrackme"/>
+
+	<!-- Vigilante -->
+	<item class="com.crazylegend.vigilante.MainActivity" name="vigilante"/>
+
+	<!-- VLC -->
+	<item class="org.videolan.vlc.StartActivity" name="vlc"/>
+
+	<!-- Voice Recorder -->
+	<item class="org.fossify.voicerecorder.activities.SplashActivity.Green" name="voice_recorder"/>
+
+	<!-- Voyager -->
+	<item class="app.vger.voyager.MainActivity" name="voyager"/>
+
+	<!-- WhatsApp -->
+	<item class="com.whatsapp.Main" name="whatsapp"/>
+
+	<!-- WOO -->
+	<item class="pt.nostech.fera.MainActivity" name="woo"/>
+
+	<!-- XING -->
+	<item class="com.xing.android.launcher.presentation.ui.LauncherActivity" name="xing"/>
+
+</appmap>
