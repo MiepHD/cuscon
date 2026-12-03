@@ -37,7 +37,7 @@ Or download the latest APK from the [Releases Section](https://github.com/MiepHD
 
 # Requests
 
-Please send requests to <a href="mailto:cuscon-requests@froxot.de">cuscon-requests@froxot.de</a> and donate something on [buymeacoffee.com](https://www.buymeacoffee.com/yazazuyo) or buy a premium request using the play store version
+Please send requests to <a href="mailto:cuscon-requests@froxot.de">cuscon-requests@froxot.de</a> and [donate something](#donation-options) or buy a premium request using the play store version
 
 # Contributing
 
