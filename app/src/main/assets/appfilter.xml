@@ -7412,4 +7412,11 @@
     <item component="ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.MultiPaneLauncherActivity}" drawable="digital_wellbeing" />
     <item component="ComponentInfo{com.radolyn.ayugram/com.exteragram.messenger.MonetIcon}" drawable="ayugram" />
     <item component="ComponentInfo{com.twitter.android/com.x.android.main.MainActivity}" drawable="x" />
+    <item component="ComponentInfo{de.mynfp.mobile/de.mynfp.mobile.MainActivity}" drawable="mynfp" />
+    <item component="ComponentInfo{com.pcloud.pass/com.pcloud.pass.MainActivity}" drawable="pcloud_pass" />
+    <item component="ComponentInfo{com.pla.embobility/com.pla.embobility.MainActivity}" drawable="e_mobility" />
+    <item component="ComponentInfo{com.pla.embobility/com.pla.embobility.MainActivity}" drawable="e_mobility" />
+    <item component="ComponentInfo{me.timschneeberger.shizustore/me.timschneeberger.shizustore.MainActivity}" drawable="shizustore" />
+    <item component="ComponentInfo{com.lastwave.app/com.lastwave.app.MainActivity}" drawable="lastwave" />
+    <item component="ComponentInfo{com.audiophile.player/com.audiophile.player.IconDefault}" drawable="resonada" />
 </resources>

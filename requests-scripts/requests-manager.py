@@ -2,8 +2,11 @@
 import json
 import os
 import re
+import sys
 import zipfile
 import shutil
+import tempfile
+import subprocess
 import requests
 from msal import PublicClientApplication, SerializableTokenCache
 from google.oauth2 import service_account
@@ -21,6 +24,9 @@ CACHE_FILE = "tokens_cache.json"
 DATABASE_FILE = "orders_db.json"
 MSG_IDS_FILE = "msg_ids.json"
 OUTPUT_DIR = "."
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+COMPARE_SCRIPT = os.path.join(SCRIPT_DIR, "compare_request_to_existing_icons.py")
 # =================================================
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -60,7 +66,7 @@ def get_ms_token():
             cache.deserialize(f.read())
 
     app = PublicClientApplication(
-        MS_CLIENT_ID, 
+        MS_CLIENT_ID,
         authority=f"https://login.microsoftonline.com/{MS_TENANT}",
         token_cache=cache
     )
@@ -105,9 +111,53 @@ def parse_email_body(body_text):
     
     return order_id, product_id
 
-def count_icons_in_zip(zip_path):
-    with zipfile.ZipFile(zip_path, 'r') as z:
-        return len([name for name in z.namelist() if name.lower().endswith(('.png', '.svg', '.jpg'))])
+
+def count_icons_in_folder(folder_path):
+    count = 0
+    for root, _, files in os.walk(folder_path):
+        for name in files:
+            if name.lower().endswith(('.png', '.svg', '.jpg', '.webp')):
+                count += 1
+    return count
+
+
+def zip_folder(source_dir, output_zip_path):
+    with zipfile.ZipFile(output_zip_path, 'w', zipfile.ZIP_DEFLATED) as zf:
+        for root, _, files in os.walk(source_dir):
+            for file in files:
+                abs_path = os.path.join(root, file)
+                rel_path = os.path.relpath(abs_path, source_dir)
+                zf.write(abs_path, rel_path)
+
+
+def process_zip_with_compare_script(zip_path, output_zip_path):
+    work_dir = tempfile.mkdtemp(prefix="order_zip_")
+    extract_dir = os.path.join(work_dir, "extracted")
+    os.makedirs(extract_dir, exist_ok=True)
+
+    try:
+        with zipfile.ZipFile(zip_path, 'r') as zf:
+            zf.extractall(extract_dir)
+
+        # Falls im ZIP nur ein einzelner Unterordner liegt, darin arbeiten; sonst direkt in extract_dir
+        entries = [e for e in os.listdir(extract_dir) if not e.startswith("__MACOSX")]
+        target_dir = extract_dir
+        if len(entries) == 1 and os.path.isdir(os.path.join(extract_dir, entries[0])):
+            target_dir = os.path.join(extract_dir, entries[0])
+
+        print(f"[*] Führe '{COMPARE_SCRIPT}' in '{target_dir}' aus...")
+        subprocess.run(
+            [sys.executable, COMPARE_SCRIPT, "-rmaa"],
+            cwd=target_dir,
+            check=True
+        )
+
+        icon_count = count_icons_in_folder(target_dir)
+        zip_folder(target_dir, output_zip_path)
+        return icon_count
+    finally:
+        shutil.rmtree(work_dir, ignore_errors=True)
+
 
 def handle_interactive_decision(subject, preview_body, error_msg):
     print("\n" + "=" * 60)
@@ -141,7 +191,7 @@ def main():
     all_messages = response.get('value', [])
     
     messages = [
-        m for m in all_messages 
+        m for m in all_messages
         if 'request' in m.get('subject', '').lower()
     ]
 
@@ -217,12 +267,28 @@ def main():
                 save_msg_ids(msg_db)
                 continue
 
-        # 5. Speichern und Zählen
-        temp_zip_path = os.path.join("/tmp", zip_attachment['name'])
+        # 5. Speichern, entpacken, Skript ausführen und neu packen
+        temp_zip_path = os.path.join(tempfile.gettempdir(), zip_attachment['name'])
         with open(temp_zip_path, 'wb') as f:
             f.write(res_download.content)
 
-        icon_count = count_icons_in_zip(temp_zip_path)
+        final_zip_path = os.path.join(OUTPUT_DIR, f"{order_id}.zip")
+
+        try:
+            icon_count = process_zip_with_compare_script(temp_zip_path, final_zip_path)
+        except subprocess.CalledProcessError as e:
+            action, _ = handle_interactive_decision(
+                subject,
+                clean_text,
+                f"Fehler bei compare_request_to_existing_icons.py (Exit-Code: {e.returncode})."
+            )
+            if action == 'ignore':
+                msg_db["ignored_msg_ids"].append(msg_id)
+                save_msg_ids(msg_db)
+            continue
+        finally:
+            if os.path.exists(temp_zip_path):
+                os.remove(temp_zip_path)
 
         # 6. Kontingent & Objekt-Struktur verwalten (paid & totalavailable sind standardmäßig null)
         existing_order = db["orders"].get(order_id)
@@ -236,10 +302,6 @@ def main():
             is_paid = None
             total_available = None
 
-        # 7. Datei verschieben & Daten speichern
-        final_zip_path = os.path.join(OUTPUT_DIR, f"{order_id}.zip")
-        shutil.move(temp_zip_path, final_zip_path)
-        
         db["orders"][order_id] = {
             "paid": is_paid,
             "requested": used_icons + icon_count,

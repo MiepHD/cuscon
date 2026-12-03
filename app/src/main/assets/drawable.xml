@@ -2,6 +2,32 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
+    <item drawable="af_file_manager" name="AF File Manager"/>
+    <item drawable="aster_mail" name="Aster Mail"/>
+    <item drawable="ayugram" name="AyuGram"/>
+    <item drawable="bambu_handy" name="Bambu Handy"/>
+    <item drawable="capacities" name="Capacities"/>
+    <item drawable="digital_wellbeing" name="Cyfrowa równowaga"/>
+    <item drawable="e_mobility" name="E-mobility"/>
+    <item drawable="empik" name="Empik"/>
+    <item drawable="f_droid" name="F-Droid"/>
+    <item drawable="glasgow_live" name="Glasgow Live"/>
+    <item drawable="huawei_audio_connect" name="HUAWEI Audio Connect"/>
+    <item drawable="kahon" name="Kahon"/>
+    <item drawable="korgnote" name="KorgNote"/>
+    <item drawable="lastwave" name="LastWave"/>
+    <item drawable="meine_apotheke" name="Meine Apotheke"/>
+    <item drawable="mynfp" name="myNFP"/>
+    <item drawable="pcloud_pass" name="pCloud Pass"/>
+    <item drawable="resonada" name="Resonāda"/>
+    <item drawable="shizustore" name="ShizuStore"/>
+    <item drawable="silentsuite" name="SilentSuite"/>
+    <item drawable="sky_news" name="Sky News"/>
+    <item drawable="splashtop_sos" name="Splashtop SOS"/>
+    <item drawable="supernova" name="Supernova"/>
+    <item drawable="supernova_settings" name="Supernova Settings"/>
+    <item drawable="x" name="X"/>
+    <item drawable="yale_home" name="Yale Home"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>
@@ -2273,6 +2299,7 @@
     <item drawable="dynamicspot"/>
     <category title="E"/>
     <item drawable="e_devlet" name="e-Devlet"/>
+    <item drawable="e_mobility" name="E-mobility"/>
     <item drawable="_7907a3c9b583f8c7e05819651a68e85d" name="e-Nabız"/>
     <item drawable="e_browser"/>
     <item drawable="e_camera"/>
@@ -3594,6 +3621,7 @@
     <item drawable="lansing_mi"/>
     <item drawable="lark_player"/>
     <item drawable="lastpass"/>
+    <item drawable="lastwave" name="LastWave"/>
     <item drawable="latch"/>
     <item drawable="lato"/>
     <item drawable="launchchat"/>
@@ -4296,6 +4324,7 @@
     <item drawable="mymind"/>
     <item drawable="mymonty"/>
     <item drawable="myne"/>
+    <item drawable="mynfp" name="myNFP"/>
     <item drawable="mynissan" name="MyNISSAN"/>
     <item drawable="mynoise"/>
     <item drawable="myntra"/>
@@ -4830,6 +4859,7 @@
     <item drawable="pcapdroid"/>
     <item drawable="pccomponentes"/>
     <item drawable="pcloud"/>
+    <item drawable="pcloud_pass" name="pCloud Pass"/>
     <item drawable="pdanet_"/>
     <item drawable="pdd"/>
     <item drawable="pdf_viewer"/>
@@ -5366,6 +5396,7 @@
     <item drawable="republik"/>
     <item drawable="resideo"/>
     <item drawable="resolution_changer"/>
+    <item drawable="resonada" name="Resonāda"/>
     <item drawable="resplash"/>
     <item drawable="resso"/>
     <item drawable="rest"/>
@@ -5654,6 +5685,7 @@
     <item drawable="shiprocket"/>
     <item drawable="shitter"/>
     <item drawable="shizuku"/>
+    <item drawable="shizustore" name="ShizuStore"/>
     <item drawable="shizuwall"/>
     <item drawable="shooglebox"/>
     <item drawable="shoop"/>
