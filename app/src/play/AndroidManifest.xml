@@ -4,5 +4,8 @@
     android:installLocation="auto">
 
     <uses-permission android:name="com.android.vending.BILLING" />
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false" />
 
 </manifest>
