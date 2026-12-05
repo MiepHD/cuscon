@@ -7419,4 +7419,31 @@
     <item component="ComponentInfo{me.timschneeberger.shizustore/me.timschneeberger.shizustore.MainActivity}" drawable="shizustore" />
     <item component="ComponentInfo{com.lastwave.app/com.lastwave.app.MainActivity}" drawable="lastwave" />
     <item component="ComponentInfo{com.audiophile.player/com.audiophile.player.IconDefault}" drawable="resonada" />
+    <item component="ComponentInfo{app.vger.voyager/app.vger.voyager.MainActivity}" drawable="voyager" />
+    <item component="ComponentInfo{app.fedilab.openmaps/app.fedilab.openmaps.MainActivity}" drawable="openmultimaps" />
+    <item component="ComponentInfo{com.github.cythara/com.github.cythara.MainActivity}" drawable="cythara" />
+    <item component="ComponentInfo{pt.gov.efatura.mobille.dev.app/pt.gov.efatura.mobille.dev.views.LauncherActivity}" drawable="e_fatura" />
+    <item component="ComponentInfo{pt.nostech.fera/pt.nostech.fera.MainActivity}" drawable="woo" />
+    <item component="ComponentInfo{org.woheller69.lavatories/org.woheller69.lavatories.activities.SplashActivity}" drawable="lavseeker" />
+    <item component="ComponentInfo{es.eoinrul.ecwt/es.eoinrul.ecwt.MainActivity}" drawable="morsetrainer" />
+    <item component="ComponentInfo{cgd.pt.caixadirectaparticulares/cgd.pt.caixadirectaparticulares.MainActivity}" drawable="caixadirecta" />
+    <item component="ComponentInfo{com.artifex.mupdf.mini.app/com.artifex.mupdf.mini.app.LibraryActivity}" drawable="mupdf_mini" />
+    <item component="ComponentInfo{org.schabi.newpipe/org.schabi.newpipe.MainActivity}" drawable="newpipe" />
+    <item component="ComponentInfo{com.groupeseb.aspirobot/com.groupeseb.aspirobot.splashscreen.SplashscreenActivity}" drawable="rowenta_robots" />
+    <item component="ComponentInfo{org.fossify.calculator/org.fossify.calculator.activities.SplashActivity.Green}" drawable="_02b6b973f9bbfe18be263529f56b700d" />
+    <item component="ComponentInfo{org.fossify.calendar/org.fossify.calendar.activities.SplashActivity.Orange}" drawable="_81a7d7402cbbb0cbcb21cced9c01b10c" />
+    <item component="ComponentInfo{com.Bisha.TI89EmuDonation/com.graph89.emulationcore.EmulatorActivity}" drawable="graph_89" />
+    <item component="ComponentInfo{com.nvllz.stepsy/com.nvllz.stepsy.ui.MainActivity}" drawable="stepsy" />
+    <item component="ComponentInfo{com.xing.android/com.xing.android.launcher.presentation.ui.LauncherActivity}" drawable="xing" />
+    <item component="ComponentInfo{com.supernova.launcher/com.supernova.launcher.LauncherActivity}" drawable="supernova" />
+    <item component="ComponentInfo{org.lufebe16.freecell/org.kivy.android.PythonActivity}" drawable="freecell4" />
+    <item component="ComponentInfo{appinventor.ai_ralmeida2010.QueimaSeguraIV/appinventor.ai_ralmeida2010.QueimaSeguraIV.Screen1}" drawable="queima_segura" />
+    <item component="ComponentInfo{com.crazylegend.vigilante/com.crazylegend.vigilante.MainActivity}" drawable="vigilante" />
+    <item component="ComponentInfo{wit.android.bcpBankingApp.millennium/wit.android.bcpBankingApp.ui.activities.SlidingMenusActivity}" drawable="millennium" />
+    <item component="ComponentInfo{com.vayunmathur.games.unblockjam/com.vayunmathur.games.unblockjam.MainActivity}" drawable="unblock_jam" />
+    <item component="ComponentInfo{com.megazord.studio.brutalistapp/com.megazord.studio.brutalistapp.MainActivity}" drawable="brutalist" />
+    <item component="ComponentInfo{org.fossify.camera/org.fossify.camera.activities.SplashActivity.Green}" drawable="_b707c6e7a0f7294d09f8f65cc178419c" />
+    <item component="ComponentInfo{app.mlauncher/com.github.codeworkscreativehub.mlauncher.MainActivity}" drawable="multi_launcher" />
+    <item component="ComponentInfo{com.supernova.launcher/com.supernova.launcher.SettingsLauncherAlias}" drawable="supernova_settings" />
+    <item component="ComponentInfo{pt.ipma.meteo/pt.ipma.meteo.StartActivity}" drawable="_b3d1f1a8a880508162742fc9ec2c464b" />
 </resources>

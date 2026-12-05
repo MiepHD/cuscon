@@ -3,30 +3,69 @@
     <version>1</version>
     <category title="New Icons"/>
     <item drawable="af_file_manager" name="AF File Manager"/>
+    <item drawable="amigo"/>
+    <item drawable="amigo_yexhe2"/>
     <item drawable="aster_mail" name="Aster Mail"/>
     <item drawable="ayugram" name="AyuGram"/>
     <item drawable="bambu_handy" name="Bambu Handy"/>
+    <item drawable="brutalist" name="brutalist"/>
+    <item drawable="caixadirecta" name="Caixadirecta"/>
+    <item drawable="_02b6b973f9bbfe18be263529f56b700d" name="Calculator"/>
+    <item drawable="calculator_tinu8r"/>
+    <item drawable="_81a7d7402cbbb0cbcb21cced9c01b10c" name="Calendar"/>
+    <item drawable="camera"/>
+    <item drawable="_b707c6e7a0f7294d09f8f65cc178419c" name="Camera"/>
+    <item drawable="camera_m56zw1"/>
     <item drawable="capacities" name="Capacities"/>
+    <item drawable="collec_the_cookies"/>
+    <item drawable="composer_bndqyk"/>
     <item drawable="digital_wellbeing" name="Cyfrowa równowaga"/>
+    <item drawable="e_fatura" name="e-fatura"/>
     <item drawable="e_mobility" name="E-mobility"/>
     <item drawable="empik" name="Empik"/>
     <item drawable="f_droid" name="F-Droid"/>
+    <item drawable="freecell4" name="FreeCell4"/>
     <item drawable="glasgow_live" name="Glasgow Live"/>
+    <item drawable="graph_89" name="Graph 89"/>
     <item drawable="huawei_audio_connect" name="HUAWEI Audio Connect"/>
     <item drawable="kahon" name="Kahon"/>
     <item drawable="korgnote" name="KorgNote"/>
     <item drawable="lastwave" name="LastWave"/>
+    <item drawable="lavseeker" name="LavSeeker"/>
     <item drawable="meine_apotheke" name="Meine Apotheke"/>
+    <item drawable="_b3d1f1a8a880508162742fc9ec2c464b" name="Meteo@IPMA"/>
+    <item drawable="millennium" name="Millennium"/>
+    <item drawable="morsetrainer" name="MorseTrainer"/>
+    <item drawable="multi_launcher" name="Multi Launcher"/>
+    <item drawable="mupdf_mini" name="MuPDF mini"/>
+    <item drawable="mupdf_mini"/>
+    <item drawable="music"/>
+    <item drawable="music_vy2wzm"/>
     <item drawable="mynfp" name="myNFP"/>
+    <item drawable="newpipe" name="NewPipe"/>
+    <item drawable="newpipe"/>
+    <item drawable="notes"/>
+    <item drawable="notes_cwckdk"/>
     <item drawable="pcloud_pass" name="pCloud Pass"/>
+    <item drawable="queima_segura" name="Queima Segura"/>
     <item drawable="resonada" name="Resonāda"/>
+    <item drawable="rowenta_robots" name="Rowenta Robots"/>
     <item drawable="shizustore" name="ShizuStore"/>
     <item drawable="silentsuite" name="SilentSuite"/>
     <item drawable="sky_news" name="Sky News"/>
     <item drawable="splashtop_sos" name="Splashtop SOS"/>
+    <item drawable="stepsy" name="Stepsy"/>
+    <item drawable="supernova" name="Supernova"/>
+    <item drawable="supernova"/>
     <item drawable="supernova" name="Supernova"/>
     <item drawable="supernova_settings" name="Supernova Settings"/>
+    <item drawable="supernova_settings" name="Supernova Settings"/>
+    <item drawable="supernova_settings"/>
+    <item drawable="unblock_jam" name="Unblock Jam"/>
+    <item drawable="vigilante" name="Vigilante"/>
+    <item drawable="woo" name="WOO"/>
     <item drawable="x" name="X"/>
+    <item drawable="xing" name="XING"/>
     <item drawable="yale_home" name="Yale Home"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
@@ -1015,6 +1054,7 @@
     <item drawable="amethyst"/>
     <item drawable="amex"/>
     <item drawable="amex_ca"/>
+    <item drawable="amigo_yexhe2"/>
     <item drawable="amnis"/>
     <item drawable="among_us"/>
     <item drawable="ampere"/>
@@ -1542,6 +1582,7 @@
     <item drawable="navegador_mi" name="browser_mi"/>
     <item drawable="navegador_de_incognito" name="browser_of_incognito"/>
     <item drawable="navegador_web_basico" name="browser_web_basico"/>
+    <item drawable="brutalist" name="brutalist"/>
     <item drawable="bsnl_selfcare"/>
     <item drawable="bt_remote"/>
     <item drawable="btc_map"/>
@@ -1601,15 +1642,19 @@
     <item drawable="caffeine"/>
     <item drawable="cairn" name="Cairn"/>
     <item drawable="caixabanknow"/>
+    <item drawable="caixadirecta" name="Caixadirecta"/>
     <item drawable="cake"/>
     <item drawable="calces"/>
+    <item drawable="_02b6b973f9bbfe18be263529f56b700d" name="Calculator"/>
     <item drawable="fossify_math" name="calculator"/>
     <item drawable="calculator"/>
     <item drawable="calculator_"/>
     <item drawable="calculator_pro"/>
+    <item drawable="calculator_tinu8r"/>
     <item drawable="calculatrice"/>
     <item drawable="calculo_de_prestamos" name="calculo_of_prestamos"/>
     <item drawable="calcyou"/>
+    <item drawable="_81a7d7402cbbb0cbcb21cced9c01b10c" name="Calendar"/>
     <item drawable="calendar"/>
     <item drawable="calendar_vayunmathur"/>
     <item drawable="calendly"/>
@@ -1625,12 +1670,14 @@
     <item drawable="calyxos_work_profile"/>
     <item drawable="camcov"/>
     <item drawable="camel"/>
+    <item drawable="_b707c6e7a0f7294d09f8f65cc178419c" name="Camera"/>
     <item drawable="appareil_photo" name="Camera"/>
     <item drawable="camera"/>
     <item drawable="camera360"/>
     <item drawable="camera_assistant"/>
     <item drawable="camera_connect"/>
     <item drawable="camera_gcam"/>
+    <item drawable="camera_m56zw1"/>
     <item drawable="camera_one"/>
     <item drawable="camera_remote"/>
     <item drawable="camera_roll"/>
@@ -1846,6 +1893,7 @@
     <item drawable="cointrend"/>
     <item drawable="collabora_office"/>
     <item drawable="collage_maker_gridart"/>
+    <item drawable="collec_the_cookies"/>
     <item drawable="color_gear_lite"/>
     <item drawable="color_grab"/>
     <item drawable="color_harmony"/>
@@ -1875,6 +1923,7 @@
     <item drawable="complete_ear_trainer"/>
     <item drawable="complications_suite"/>
     <item drawable="composer"/>
+    <item drawable="composer_bndqyk"/>
     <item drawable="compra_online"/>
     <item drawable="comprehensive_islamic_library"/>
     <item drawable="compte_ameli"/>
@@ -2299,6 +2348,7 @@
     <item drawable="dynamicspot"/>
     <category title="E"/>
     <item drawable="e_devlet" name="e-Devlet"/>
+    <item drawable="e_fatura" name="e-fatura"/>
     <item drawable="e_mobility" name="E-mobility"/>
     <item drawable="_7907a3c9b583f8c7e05819651a68e85d" name="e-Nabız"/>
     <item drawable="e_browser"/>
@@ -2731,6 +2781,7 @@
     <item drawable="freebox_connect"/>
     <item drawable="freebox_espace_abonne"/>
     <item drawable="freecbt"/>
+    <item drawable="freecell4" name="FreeCell4"/>
     <item drawable="freecharge"/>
     <item drawable="freecodecamp"/>
     <item drawable="freedom24"/>
@@ -2963,6 +3014,7 @@
     <item drawable="grafikrechner"/>
     <item drawable="grammarly"/>
     <item drawable="gramophone"/>
+    <item drawable="graph_89" name="Graph 89"/>
     <item drawable="grapheneos_camera"/>
     <item drawable="graphhopper_maps"/>
     <item drawable="graphical"/>
@@ -3627,6 +3679,7 @@
     <item drawable="launchchat"/>
     <item drawable="launcher"/>
     <item drawable="launcher_ops"/>
+    <item drawable="lavseeker" name="LavSeeker"/>
     <item drawable="lawnchair"/>
     <item drawable="lawnchair_einstellungen"/>
     <item drawable="lawnicons"/>
@@ -3999,6 +4052,7 @@
     <item drawable="metamask"/>
     <item drawable="meteo"/>
     <item drawable="meteotrends" name="Meteo Trends"/>
+    <item drawable="_b3d1f1a8a880508162742fc9ec2c464b" name="Meteo@IPMA"/>
     <item drawable="meteoblue"/>
     <item drawable="meteocat"/>
     <item drawable="meteociel"/>
@@ -4050,6 +4104,7 @@
     <item drawable="miles"/>
     <item drawable="miles_and_more"/>
     <item drawable="milestones"/>
+    <item drawable="millennium" name="Millennium"/>
     <item drawable="milthm"/>
     <item drawable="mimo"/>
     <item drawable="mina_svg_viewer"/>
@@ -4179,6 +4234,7 @@
     <item drawable="morse_code"/>
     <item drawable="morse_mentor"/>
     <item drawable="morse_mentor_pro_licence"/>
+    <item drawable="morsetrainer" name="MorseTrainer"/>
     <item drawable="mosaic"/>
     <item drawable="moshaf_ebn_othaimeen"/>
     <item drawable="moshidon"/>
@@ -4221,6 +4277,7 @@
     <item drawable="mulch"/>
     <item drawable="mull"/>
     <item drawable="mullvad_vpn"/>
+    <item drawable="multi_launcher" name="Multi Launcher"/>
     <item drawable="multi_apk_installer"/>
     <item drawable="multi_calculator"/>
     <item drawable="multicines"/>
@@ -4233,6 +4290,7 @@
     <item drawable="munchen_navigator"/>
     <item drawable="mundo_consum"/>
     <item drawable="munzee"/>
+    <item drawable="mupdf_mini"/>
     <item drawable="musclebooster"/>
     <item drawable="musclewiki"/>
     <item drawable="musescore"/>
@@ -4244,6 +4302,7 @@
     <item drawable="music_player_jrt"/>
     <item drawable="music_pro"/>
     <item drawable="music_theory_companion"/>
+    <item drawable="music_vy2wzm"/>
     <item drawable="musicboard"/>
     <item drawable="musicbrainz"/>
     <item drawable="musiccast"/>
@@ -4532,6 +4591,7 @@
     <item drawable="notepad_farmerbb"/>
     <item drawable="notepaper"/>
     <item drawable="notes"/>
+    <item drawable="notes_cwckdk"/>
     <item drawable="notesnook"/>
     <item drawable="notewise"/>
     <item drawable="nothing_kwgt"/>
@@ -5241,6 +5301,7 @@
     <item drawable="qralarm"/>
     <item drawable="qrserv"/>
     <item drawable="quad9_connect"/>
+    <item drawable="queima_segura" name="Queima Segura"/>
     <item drawable="questmobile"/>
     <item drawable="quetta"/>
     <item drawable="quick_search" name="Quick Search"/>
@@ -5480,6 +5541,7 @@
     <item drawable="router_setup_page"/>
     <item drawable="routinery"/>
     <item drawable="routines_" name="Routines"/>
+    <item drawable="rowenta_robots" name="Rowenta Robots"/>
     <item drawable="royal_bank"/>
     <item drawable="royal_road"/>
     <item drawable="rp"/>
@@ -6010,6 +6072,7 @@
     <item drawable="stellarium"/>
     <item drawable="step_tracker_pedometer"/>
     <item drawable="stepik"/>
+    <item drawable="stepsy" name="Stepsy"/>
     <item drawable="sticker_maker"/>
     <item drawable="stickerly"/>
     <item drawable="stickerstyle"/>
@@ -6529,6 +6592,7 @@
     <item drawable="ultrasonic"/>
     <item drawable="umr" name="UMR"/>
     <item drawable="umweltbanking"/>
+    <item drawable="unblock_jam" name="Unblock Jam"/>
     <item drawable="unciv"/>
     <item drawable="underdog" name="Underdog"/>
     <item drawable="underwatermelon"/>
@@ -6677,6 +6741,7 @@
     <item drawable="videos"/>
     <item drawable="vidya_music"/>
     <item drawable="viewer_for_khan_academy"/>
+    <item drawable="vigilante" name="Vigilante"/>
     <item drawable="vilaweb"/>
     <item drawable="village_medical" name="Village Medical"/>
     <item drawable="vimage"/>
@@ -7013,6 +7078,7 @@
     <item drawable="wonderland"/>
     <item drawable="wonderous"/>
     <item drawable="wonderputt_forever"/>
+    <item drawable="woo" name="WOO"/>
     <item drawable="wooask"/>
     <item drawable="word"/>
     <item drawable="word_connect_word_search_pro"/>
@@ -7067,6 +7133,7 @@
     <item drawable="xhs"/>
     <item drawable="xiaomi_earbuds"/>
     <item drawable="xiaomi_home"/>
+    <item drawable="xing" name="XING"/>
     <item drawable="xkcd"/>
     <item drawable="xls_viewer"/>
     <item drawable="xmanager"/>
