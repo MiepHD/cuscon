@@ -7,7 +7,7 @@
 	<AppIcon name="com.amaze.fileutilities/com.amaze.fileutilities.home_page.MainActivity" image="amaze_utilities"/>
 
 	<!-- amigo -->
-	<AppIcon name="pt.oteuamigo/pt.oteuamigo.SplashActivity" image="amigo"/>
+	<AppIcon name="pt.oteuamigo/pt.oteuamigo.SplashActivity" image="amigo_yexhe2"/>
 
 	<!-- APKPure -->
 	<AppIcon name="com.apkpure.aegon/com.apkpure.aegon.main.activity.FirstSeemPageActivity" image="apkpure"/>
@@ -43,7 +43,7 @@
 	<AppIcon name="cgd.pt.caixadirectaparticulares/cgd.pt.caixadirectaparticulares.MainActivity" image="caixadirecta"/>
 
 	<!-- Calculator -->
-	<AppIcon name="com.simplemobiletools.calculator/com.simplemobiletools.calculator.activities.SplashActivity.Green" image="calculator"/>
+	<AppIcon name="com.simplemobiletools.calculator/com.simplemobiletools.calculator.activities.SplashActivity.Green" image="calculator_tinu8r"/>
 
 	<!-- Calculator -->
 	<AppIcon name="org.fossify.calculator/org.fossify.calculator.activities.SplashActivity.Green" image="calculator_1795207514844.png"/>
@@ -55,7 +55,7 @@
 	<AppIcon name="org.fossify.calendar/org.fossify.calendar.activities.SplashActivity.Orange" image="calendar_1795207514903.png"/>
 
 	<!-- Camera -->
-	<AppIcon name="com.mediatek.camera/com.mediatek.camera.CameraLauncher" image="camera"/>
+	<AppIcon name="com.mediatek.camera/com.mediatek.camera.CameraLauncher" image="camera_m56zw1"/>
 
 	<!-- Camera -->
 	<AppIcon name="org.fossify.camera/org.fossify.camera.activities.SplashActivity.Green" image="camera_1795207514945.png"/>
@@ -73,7 +73,7 @@
 	<AppIcon name="com.bobek.compass/com.bobek.compass.MainActivity" image="compass"/>
 
 	<!-- Composer -->
-	<AppIcon name="apps.hyakutake.composer/apps.hyakutake.composer.MainActivity" image="composer"/>
+	<AppIcon name="apps.hyakutake.composer/apps.hyakutake.composer.MainActivity" image="composer_bndqyk"/>
 
 	<!-- Contacts -->
 	<AppIcon name="org.fossify.contacts/org.fossify.contacts.activities.SplashActivity.Orange" image="contacts"/>
@@ -187,7 +187,7 @@
 	<AppIcon name="com.artifex.mupdf.mini.app/com.artifex.mupdf.mini.app.LibraryActivity" image="mupdf_mini"/>
 
 	<!-- Music -->
-	<AppIcon name="com.maxfour.music/com.maxfour.music.ui.activities.MainActivity" image="music"/>
+	<AppIcon name="com.maxfour.music/com.maxfour.music.ui.activities.MainActivity" image="music_vy2wzm"/>
 
 	<!-- myDPD -->
 	<AppIcon name="com.dpdgroup.chatbot.lemny.prod/com.dpdgroup.chatbot.MainActivity" image="mydpd"/>
@@ -205,7 +205,7 @@
 	<AppIcon name="com.omgodse.notally/com.omgodse.notally.activities.MainActivity" image="notally"/>
 
 	<!-- Notes -->
-	<AppIcon name="org.fossify.notes/org.fossify.notes.activities.SplashActivity.Green" image="notes"/>
+	<AppIcon name="org.fossify.notes/org.fossify.notes.activities.SplashActivity.Green" image="notes_cwckdk"/>
 
 	<!-- OpenMultiMaps -->
 	<AppIcon name="app.fedilab.openmaps/app.fedilab.openmaps.MainActivity" image="openmultimaps"/>
