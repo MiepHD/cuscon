@@ -2,12 +2,8 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
-    <item drawable="af_file_manager" name="AF File Manager"/>
     <item drawable="amigo"/>
     <item drawable="amigo_yexhe2"/>
-    <item drawable="aster_mail" name="Aster Mail"/>
-    <item drawable="ayugram" name="AyuGram"/>
-    <item drawable="bambu_handy" name="Bambu Handy"/>
     <item drawable="brutalist" name="brutalist"/>
     <item drawable="caixadirecta" name="Caixadirecta"/>
     <item drawable="_02b6b973f9bbfe18be263529f56b700d" name="Calculator"/>
@@ -16,23 +12,14 @@
     <item drawable="camera"/>
     <item drawable="_b707c6e7a0f7294d09f8f65cc178419c" name="Camera"/>
     <item drawable="camera_m56zw1"/>
-    <item drawable="capacities" name="Capacities"/>
     <item drawable="collec_the_cookies"/>
     <item drawable="composer_bndqyk"/>
-    <item drawable="digital_wellbeing" name="Cyfrowa równowaga"/>
     <item drawable="e_fatura" name="e-fatura"/>
     <item drawable="e_mobility" name="E-mobility"/>
-    <item drawable="empik" name="Empik"/>
-    <item drawable="f_droid" name="F-Droid"/>
     <item drawable="freecell4" name="FreeCell4"/>
-    <item drawable="glasgow_live" name="Glasgow Live"/>
     <item drawable="graph_89" name="Graph 89"/>
-    <item drawable="huawei_audio_connect" name="HUAWEI Audio Connect"/>
-    <item drawable="kahon" name="Kahon"/>
-    <item drawable="korgnote" name="KorgNote"/>
     <item drawable="lastwave" name="LastWave"/>
     <item drawable="lavseeker" name="LavSeeker"/>
-    <item drawable="meine_apotheke" name="Meine Apotheke"/>
     <item drawable="_b3d1f1a8a880508162742fc9ec2c464b" name="Meteo@IPMA"/>
     <item drawable="millennium" name="Millennium"/>
     <item drawable="morsetrainer" name="MorseTrainer"/>
@@ -51,22 +38,12 @@
     <item drawable="resonada" name="Resonāda"/>
     <item drawable="rowenta_robots" name="Rowenta Robots"/>
     <item drawable="shizustore" name="ShizuStore"/>
-    <item drawable="silentsuite" name="SilentSuite"/>
-    <item drawable="sky_news" name="Sky News"/>
-    <item drawable="splashtop_sos" name="Splashtop SOS"/>
     <item drawable="stepsy" name="Stepsy"/>
     <item drawable="supernova" name="Supernova"/>
-    <item drawable="supernova"/>
-    <item drawable="supernova" name="Supernova"/>
     <item drawable="supernova_settings" name="Supernova Settings"/>
-    <item drawable="supernova_settings" name="Supernova Settings"/>
-    <item drawable="supernova_settings"/>
     <item drawable="unblock_jam" name="Unblock Jam"/>
     <item drawable="vigilante" name="Vigilante"/>
-    <item drawable="woo" name="WOO"/>
-    <item drawable="x" name="X"/>
     <item drawable="xing" name="XING"/>
-    <item drawable="yale_home" name="Yale Home"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>
