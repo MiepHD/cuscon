@@ -2,7 +2,14 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
+    <item drawable="aroma" name="Aroma"/>
+    <item drawable="casse_o_player" name="Casse-o-player"/>
+    <item drawable="jabra_plus" name="Jabra Plus"/>
+    <item drawable="kasa" name="Kasa"/>
+    <item drawable="_d85d94fca2a47dc406c7b84d6c924f02" name="Mobiler EU Login"/>
     <item drawable="nostalgicflow" name="NostalgicFlow"/>
+    <item drawable="paper_launcher" name="Paper Launcher"/>
+    <item drawable="qobuz_ywfoa7" name="Qobuz"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>
@@ -1121,6 +1128,7 @@
     <item drawable="aria2app"/>
     <item drawable="arlo_secure"/>
     <item drawable="armoury_crate"/>
+    <item drawable="aroma" name="Aroma"/>
     <item drawable="around"/>
     <item drawable="arte"/>
     <item drawable="artflow"/>
@@ -1662,6 +1670,7 @@
     <item drawable="cash_prank_app"/>
     <item drawable="cash_tornado"/>
     <item drawable="casio_watches"/>
+    <item drawable="casse_o_player" name="Casse-o-player"/>
     <item drawable="castchat"/>
     <item drawable="castle_defender_premium"/>
     <item drawable="cat_scanner"/>
@@ -3371,6 +3380,7 @@
     <item drawable="izzyondroid"/>
     <category title="J"/>
     <item drawable="j2me_loader"/>
+    <item drawable="jabra_plus" name="Jabra Plus"/>
     <item drawable="jackd"/>
     <item drawable="jaco"/>
     <item drawable="jakdojade"/>
@@ -3467,6 +3477,7 @@
     <item drawable="karma_fw"/>
     <item drawable="karout_online"/>
     <item drawable="karteikarten"/>
+    <item drawable="kasa" name="Kasa"/>
     <item drawable="katwarn"/>
     <item drawable="kaufland"/>
     <item drawable="kauth"/>
@@ -4102,6 +4113,7 @@
     <item drawable="mobile_health"/>
     <item drawable="mobile_legends_bang_bang"/>
     <item drawable="mobile_security"/>
+    <item drawable="_d85d94fca2a47dc406c7b84d6c924f02" name="Mobiler EU Login"/>
     <item drawable="mobiletrans"/>
     <item drawable="mobilism"/>
     <item drawable="mobility_carsharing"/>
@@ -4801,6 +4813,7 @@
     <item drawable="papa_ginos"/>
     <item drawable="papa_johns"/>
     <item drawable="papa_johns_green"/>
+    <item drawable="paper_launcher" name="Paper Launcher"/>
     <item drawable="paper_copy"/>
     <item drawable="papercraft"/>
     <item drawable="paperless_mobile"/>
@@ -5222,6 +5235,7 @@
     <item drawable="qiwi"/>
     <item drawable="qksms"/>
     <item drawable="qmanager"/>
+    <item drawable="qobuz_ywfoa7" name="Qobuz"/>
     <item drawable="qobuz"/>
     <item drawable="qooapp"/>
     <item drawable="qownnotes" name="QOwnNotes"/>

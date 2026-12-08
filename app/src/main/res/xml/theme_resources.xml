@@ -7333,4 +7333,11 @@
     <AppIcon name="com.supernova.launcher/com.supernova.launcher.SettingsLauncherAlias" image="supernova_settings"/>
     <AppIcon name="pt.ipma.meteo/pt.ipma.meteo.StartActivity" image="_b3d1f1a8a880508162742fc9ec2c464b"/>
     <AppIcon name="com.nostalgicflow.app/com.nostalgicflow.app.MainActivity" image="nostalgicflow"/>
+    <AppIcon name="com.paperlauncher/com.paperlauncher.MainActivity" image="paper_launcher"/>
+    <AppIcon name="com.hornwerk.compactcassetteplayer/com.hornwerk.compactcassetteplayer.Activities.ShowcaseActivity" image="casse_o_player"/>
+    <AppIcon name="com.qobuz.music/com.qobuz.android.mobile.app.IconDark" image="qobuz_ywfoa7"/>
+    <AppIcon name="app.aroma/app.aroma.MainActivity" image="aroma"/>
+    <AppIcon name="com.tplink.kasa_android/com.tplink.iot.view.welcome.StartupActivity" image="kasa"/>
+    <AppIcon name="com.jabra.plus/com.jabra.plus.MainActivity" image="jabra_plus"/>
+    <AppIcon name="eu.europa.ec.ecas/eu.europa.ec.ecas.MainActivity" image="_d85d94fca2a47dc406c7b84d6c924f02"/>
 </Theme>

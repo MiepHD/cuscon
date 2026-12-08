@@ -7447,4 +7447,11 @@
     <item component="ComponentInfo{com.supernova.launcher/com.supernova.launcher.SettingsLauncherAlias}" drawable="supernova_settings" />
     <item component="ComponentInfo{pt.ipma.meteo/pt.ipma.meteo.StartActivity}" drawable="_b3d1f1a8a880508162742fc9ec2c464b" />
     <item component="ComponentInfo{com.nostalgicflow.app/com.nostalgicflow.app.MainActivity}" drawable="nostalgicflow" />
+    <item component="ComponentInfo{com.paperlauncher/com.paperlauncher.MainActivity}" drawable="paper_launcher" />
+    <item component="ComponentInfo{com.hornwerk.compactcassetteplayer/com.hornwerk.compactcassetteplayer.Activities.ShowcaseActivity}" drawable="casse_o_player" />
+    <item component="ComponentInfo{com.qobuz.music/com.qobuz.android.mobile.app.IconDark}" drawable="qobuz_ywfoa7" />
+    <item component="ComponentInfo{app.aroma/app.aroma.MainActivity}" drawable="aroma" />
+    <item component="ComponentInfo{com.tplink.kasa_android/com.tplink.iot.view.welcome.StartupActivity}" drawable="kasa" />
+    <item component="ComponentInfo{com.jabra.plus/com.jabra.plus.MainActivity}" drawable="jabra_plus" />
+    <item component="ComponentInfo{eu.europa.ec.ecas/eu.europa.ec.ecas.MainActivity}" drawable="_d85d94fca2a47dc406c7b84d6c924f02" />
 </resources>
