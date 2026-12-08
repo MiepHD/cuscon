@@ -7299,4 +7299,38 @@
     <AppIcon name="com.radolyn.ayugram/com.exteragram.messenger.MonetIcon" image="ayugram"/>
     <AppIcon name="com.twitter.android/com.x.android.main.MainActivity" image="x"/>
     <AppIcon name="btools.routingapp/btools.routingapp.BRouterActivity" image="brouter"/>
+    <AppIcon name="de.mynfp.mobile/de.mynfp.mobile.MainActivity" image="mynfp"/>
+    <AppIcon name="com.pcloud.pass/com.pcloud.pass.MainActivity" image="pcloud_pass"/>
+    <AppIcon name="com.pla.embobility/com.pla.embobility.MainActivity" image="e_mobility"/>
+    <AppIcon name="com.pla.embobility/com.pla.embobility.MainActivity" image="e_mobility"/>
+    <AppIcon name="me.timschneeberger.shizustore/me.timschneeberger.shizustore.MainActivity" image="shizustore"/>
+    <AppIcon name="com.lastwave.app/com.lastwave.app.MainActivity" image="lastwave"/>
+    <AppIcon name="com.audiophile.player/com.audiophile.player.IconDefault" image="resonada"/>
+    <AppIcon name="app.vger.voyager/app.vger.voyager.MainActivity" image="voyager"/>
+    <AppIcon name="app.fedilab.openmaps/app.fedilab.openmaps.MainActivity" image="openmultimaps"/>
+    <AppIcon name="com.github.cythara/com.github.cythara.MainActivity" image="cythara"/>
+    <AppIcon name="pt.gov.efatura.mobille.dev.app/pt.gov.efatura.mobille.dev.views.LauncherActivity" image="e_fatura"/>
+    <AppIcon name="pt.nostech.fera/pt.nostech.fera.MainActivity" image="woo"/>
+    <AppIcon name="org.woheller69.lavatories/org.woheller69.lavatories.activities.SplashActivity" image="lavseeker"/>
+    <AppIcon name="es.eoinrul.ecwt/es.eoinrul.ecwt.MainActivity" image="morsetrainer"/>
+    <AppIcon name="cgd.pt.caixadirectaparticulares/cgd.pt.caixadirectaparticulares.MainActivity" image="caixadirecta"/>
+    <AppIcon name="com.artifex.mupdf.mini.app/com.artifex.mupdf.mini.app.LibraryActivity" image="mupdf_mini"/>
+    <AppIcon name="org.schabi.newpipe/org.schabi.newpipe.MainActivity" image="newpipe"/>
+    <AppIcon name="com.groupeseb.aspirobot/com.groupeseb.aspirobot.splashscreen.SplashscreenActivity" image="rowenta_robots"/>
+    <AppIcon name="org.fossify.calculator/org.fossify.calculator.activities.SplashActivity.Green" image="_02b6b973f9bbfe18be263529f56b700d"/>
+    <AppIcon name="org.fossify.calendar/org.fossify.calendar.activities.SplashActivity.Orange" image="_81a7d7402cbbb0cbcb21cced9c01b10c"/>
+    <AppIcon name="com.Bisha.TI89EmuDonation/com.graph89.emulationcore.EmulatorActivity" image="graph_89"/>
+    <AppIcon name="com.nvllz.stepsy/com.nvllz.stepsy.ui.MainActivity" image="stepsy"/>
+    <AppIcon name="com.xing.android/com.xing.android.launcher.presentation.ui.LauncherActivity" image="xing"/>
+    <AppIcon name="com.supernova.launcher/com.supernova.launcher.LauncherActivity" image="supernova"/>
+    <AppIcon name="org.lufebe16.freecell/org.kivy.android.PythonActivity" image="freecell4"/>
+    <AppIcon name="appinventor.ai_ralmeida2010.QueimaSeguraIV/appinventor.ai_ralmeida2010.QueimaSeguraIV.Screen1" image="queima_segura"/>
+    <AppIcon name="com.crazylegend.vigilante/com.crazylegend.vigilante.MainActivity" image="vigilante"/>
+    <AppIcon name="wit.android.bcpBankingApp.millennium/wit.android.bcpBankingApp.ui.activities.SlidingMenusActivity" image="millennium"/>
+    <AppIcon name="com.vayunmathur.games.unblockjam/com.vayunmathur.games.unblockjam.MainActivity" image="unblock_jam"/>
+    <AppIcon name="com.megazord.studio.brutalistapp/com.megazord.studio.brutalistapp.MainActivity" image="brutalist"/>
+    <AppIcon name="org.fossify.camera/org.fossify.camera.activities.SplashActivity.Green" image="_b707c6e7a0f7294d09f8f65cc178419c"/>
+    <AppIcon name="app.mlauncher/com.github.codeworkscreativehub.mlauncher.MainActivity" image="multi_launcher"/>
+    <AppIcon name="com.supernova.launcher/com.supernova.launcher.SettingsLauncherAlias" image="supernova_settings"/>
+    <AppIcon name="pt.ipma.meteo/pt.ipma.meteo.StartActivity" image="_b3d1f1a8a880508162742fc9ec2c464b"/>
 </Theme>

@@ -177,6 +177,7 @@ google_credentials.json
 orders_db.json
 msg_ids.json
 note.txt
+.icon_hashes.json
 
 drawable-mdpi/
 drawable-hdpi/

@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="changelog_date">21.11.2026</string>
+    <string name="changelog_date">05.12.2026</string>
     <string-array name="changelog">
+        <item>4.1.2.8:</item>
+        <item>Added myNFP, pCloud Pass, ShizuStore, LastWave, Resonāda, amigo, Calculator, Camera, Composer, Music, Notes, Calculator, Calendar, amigo, Meteo@IPMA, Camera, brutalist, Caixadirecta, camera, collec_the_cookies, e-fatura, FreeCell4, Graph 89, LavSeeker, Millennium, MorseTrainer, Multi Launcher, music, notes, Queima Segura, Rowenta Robots, Stepsy, Unblock Jam, Vigilante, WOO, XING</item>
+
         <item>4.1.2.6:</item>
         <item>Added Capacities, HUAWEI Audio Connect, Meine Apotheke, SilentSuite, Splashtop SOS, KorgNote, Supernova, Supernova Settings, Bambu Handy, Glasgow Live, Sky News, Yale Home, Aster Mail, AF File Manager, AyuGram, Cyfrowa równowaga, Empik, Kahon</item>
         <item>Updated F-Droid, X</item>
@@ -38,7 +41,7 @@
         <item>New donation option to F-Droid version</item>
         <item>New premium requests for 1, 3, 5, 7 and 9 icons so you can buy the exact amount you want to request.</item>
         <item>Added Ko-Fi, anyapk, Aspalt Legends Unite, AVNC, AZ Mobile ID, Frys Food, GlendaleOne, Google Japanese Input, Health Monitor, HealthEquity, High Sports Analog, Liberty Mutual, MyNISSAN, New EoS Fitness, North Pole Christmas, ObtainX, Okta Verify, Personify Health, Printer Finder, Quick Search, Routines Plus, Sabbath School, Sabbath School Quarterly, Safeway, Southwest Gas, SRP Power, Studio, Termux X11, TIDE, Toyota FS, Ultra, UMR, Village Medical, Wellbeats</item>
-        <item>Improved Bible, Termux:Widget</item>
+        <item>Improved Bible, Termux:Widget, E-mobility, MuPDF mini, NewPipe, Supernova, Supernova Settings, MuPDF mini, NewPipe, Supernova, Supernova Settings</item>
         <item>Thanks a lot to @github:Green0Field who contributed most icons for this release.</item>
         <item>4.1.1.0:</item>
         <item><![CDATA[Contributing your icons has just become a lot easier! Read the <a href="https://github.com/MiepHD/cuscon">Readme on Github</a> for more info.]]></item>
