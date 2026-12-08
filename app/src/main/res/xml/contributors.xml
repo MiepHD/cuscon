@@ -18,7 +18,7 @@
         link="https://github.com/Enderdrache42" />
     <contributor
         name="alisonatwork"
-        contribution="K9 Mail, ReThink DNS, Hanping, Translator"
+        contribution="K9 Mail, ReThink DNS, Hanping, Translator, brouter"
         image="contributor_alisonatwork"
         link="https://github.com/alisonatwork" />
     <contributor
@@ -61,4 +61,9 @@
         contribution="Syncthing Fork"
         image="contributor_arkhan"
         link="https://github.com/Arkhan" />
+        <contributor
+        name="Miguel Guerreiro"
+        contribution="Amigo, Brutalist, Caixadirecta, Collect the Cookies, Composer, Cynthara, E-Fatura, Freecell4, Graph 89, meteo@IPMA, Lavseeker, Metiq, Millennium, Morse Trainer, Multi Launcher, MuPDF Mini, Music, Newpipe, Notes, Openmultimaps, Queima Segura, Rowenta Robots, Stepsy, Supernova, Supernova Settings, Unblock Jam, Vigilante, Voyager, Woo and Xing"
+        image="contributor_miguelpguerreiro"
+        link="https://github.com/miguelpguerreiro" />
 </resources>
