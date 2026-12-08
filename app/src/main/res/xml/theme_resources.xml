@@ -7332,4 +7332,5 @@
     <AppIcon name="app.mlauncher/com.github.codeworkscreativehub.mlauncher.MainActivity" image="multi_launcher"/>
     <AppIcon name="com.supernova.launcher/com.supernova.launcher.SettingsLauncherAlias" image="supernova_settings"/>
     <AppIcon name="pt.ipma.meteo/pt.ipma.meteo.StartActivity" image="_b3d1f1a8a880508162742fc9ec2c464b"/>
+    <AppIcon name="com.nostalgicflow.app/com.nostalgicflow.app.MainActivity" image="nostalgicflow"/>
 </Theme>

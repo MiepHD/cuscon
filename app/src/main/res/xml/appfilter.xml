@@ -7446,4 +7446,5 @@
     <item component="ComponentInfo{app.mlauncher/com.github.codeworkscreativehub.mlauncher.MainActivity}" drawable="multi_launcher" />
     <item component="ComponentInfo{com.supernova.launcher/com.supernova.launcher.SettingsLauncherAlias}" drawable="supernova_settings" />
     <item component="ComponentInfo{pt.ipma.meteo/pt.ipma.meteo.StartActivity}" drawable="_b3d1f1a8a880508162742fc9ec2c464b" />
+    <item component="ComponentInfo{com.nostalgicflow.app/com.nostalgicflow.app.MainActivity}" drawable="nostalgicflow" />
 </resources>

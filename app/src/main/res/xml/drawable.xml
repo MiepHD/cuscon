@@ -2,48 +2,7 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
-    <item drawable="amigo"/>
-    <item drawable="amigo_yexhe2"/>
-    <item drawable="brutalist" name="brutalist"/>
-    <item drawable="caixadirecta" name="Caixadirecta"/>
-    <item drawable="_02b6b973f9bbfe18be263529f56b700d" name="Calculator"/>
-    <item drawable="calculator_tinu8r"/>
-    <item drawable="_81a7d7402cbbb0cbcb21cced9c01b10c" name="Calendar"/>
-    <item drawable="camera"/>
-    <item drawable="_b707c6e7a0f7294d09f8f65cc178419c" name="Camera"/>
-    <item drawable="camera_m56zw1"/>
-    <item drawable="collec_the_cookies"/>
-    <item drawable="composer_bndqyk"/>
-    <item drawable="e_fatura" name="e-fatura"/>
-    <item drawable="e_mobility" name="E-mobility"/>
-    <item drawable="freecell4" name="FreeCell4"/>
-    <item drawable="graph_89" name="Graph 89"/>
-    <item drawable="lastwave" name="LastWave"/>
-    <item drawable="lavseeker" name="LavSeeker"/>
-    <item drawable="_b3d1f1a8a880508162742fc9ec2c464b" name="Meteo@IPMA"/>
-    <item drawable="millennium" name="Millennium"/>
-    <item drawable="morsetrainer" name="MorseTrainer"/>
-    <item drawable="multi_launcher" name="Multi Launcher"/>
-    <item drawable="mupdf_mini" name="MuPDF mini"/>
-    <item drawable="mupdf_mini"/>
-    <item drawable="music"/>
-    <item drawable="music_vy2wzm"/>
-    <item drawable="mynfp" name="myNFP"/>
-    <item drawable="newpipe" name="NewPipe"/>
-    <item drawable="newpipe"/>
-    <item drawable="notes"/>
-    <item drawable="notes_cwckdk"/>
-    <item drawable="pcloud_pass" name="pCloud Pass"/>
-    <item drawable="queima_segura" name="Queima Segura"/>
-    <item drawable="resonada" name="Resonāda"/>
-    <item drawable="rowenta_robots" name="Rowenta Robots"/>
-    <item drawable="shizustore" name="ShizuStore"/>
-    <item drawable="stepsy" name="Stepsy"/>
-    <item drawable="supernova" name="Supernova"/>
-    <item drawable="supernova_settings" name="Supernova Settings"/>
-    <item drawable="unblock_jam" name="Unblock Jam"/>
-    <item drawable="vigilante" name="Vigilante"/>
-    <item drawable="xing" name="XING"/>
+    <item drawable="nostalgicflow" name="NostalgicFlow"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>
@@ -4555,6 +4514,7 @@
     <item drawable="norton_identity"/>
     <item drawable="nos"/>
     <item drawable="nostalgianes_pro"/>
+    <item drawable="nostalgicflow" name="NostalgicFlow"/>
     <item drawable="notally"/>
     <item drawable="notallyx"/>
     <item drawable="note_fighter"/>
