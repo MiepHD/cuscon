@@ -7298,6 +7298,7 @@
     <AppIcon name="com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.MultiPaneLauncherActivity" image="digital_wellbeing"/>
     <AppIcon name="com.radolyn.ayugram/com.exteragram.messenger.MonetIcon" image="ayugram"/>
     <AppIcon name="com.twitter.android/com.x.android.main.MainActivity" image="x"/>
+    <AppIcon name="btools.routingapp/btools.routingapp.BRouterActivity" image="brouter"/>
     <AppIcon name="de.mynfp.mobile/de.mynfp.mobile.MainActivity" image="mynfp"/>
     <AppIcon name="com.pcloud.pass/com.pcloud.pass.MainActivity" image="pcloud_pass"/>
     <AppIcon name="com.pla.embobility/com.pla.embobility.MainActivity" image="e_mobility"/>
