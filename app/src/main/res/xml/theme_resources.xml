@@ -7340,4 +7340,16 @@
     <AppIcon name="com.tplink.kasa_android/com.tplink.iot.view.welcome.StartupActivity" image="kasa"/>
     <AppIcon name="com.jabra.plus/com.jabra.plus.MainActivity" image="jabra_plus"/>
     <AppIcon name="eu.europa.ec.ecas/eu.europa.ec.ecas.MainActivity" image="_d85d94fca2a47dc406c7b84d6c924f02"/>
+    <AppIcon name="net.anifam.app/net.anifam.app.MainActivity" image="anifam"/>
+    <AppIcon name="com.stremio.one/com.stremio.android.MainActivity" image="stremio"/>
+    <AppIcon name="com.indopremier.ipot/com.indopremier.ipot.MainActivity" image="ipot"/>
+    <AppIcon name="com.stockbit.android/com.stockbit.android.ui.splashscreen.SplashScreenActivity" image="stockbit"/>
+    <AppIcon name="me.arsentsn.noirplayer/me.arsentsn.noirplayer.MainActivity" image="noir_player"/>
+    <AppIcon name="com.aionyxe.cyberpunk/com.aionyxe.cyberpunk.MainActivity" image="cyberpunk"/>
+    <AppIcon name="com.tbig.playerpro/com.tbig.playerpro.MusicBrowserActivity" image="playerpro"/>
+    <AppIcon name="ajaib.co.id/ajaib.co.id.pages.splash.SplashActivity" image="ajaib"/>
+    <AppIcon name="com.melody.app/com.melody.app.MainActivity" image="melody"/>
+    <AppIcon name="com.sonetro.music/com.sonetro.music.MainActivity" image="music_38zxdy"/>
+    <AppIcon name="com.nuvio.app/com.nuvio.app.launcher.AppIconDefault" image="nuvio"/>
+    <AppIcon name="com.samruston.todo/com.samruston.todo.MainActivity" image="headscratch"/>
 </Theme>

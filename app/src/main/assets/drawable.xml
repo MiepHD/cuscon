@@ -2,14 +2,26 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
+    <item drawable="ajaib" name="Ajaib"/>
+    <item drawable="anifam" name="AniFam"/>
     <item drawable="aroma" name="Aroma"/>
     <item drawable="casse_o_player" name="Casse-o-player"/>
+    <item drawable="cyberpunk" name="Cyberpunk"/>
+    <item drawable="headscratch" name="Headscratch"/>
+    <item drawable="ipot" name="IPOT"/>
     <item drawable="jabra_plus" name="Jabra Plus"/>
     <item drawable="kasa" name="Kasa"/>
+    <item drawable="melody" name="Melody"/>
     <item drawable="_d85d94fca2a47dc406c7b84d6c924f02" name="Mobiler EU Login"/>
+    <item drawable="music_38zxdy" name="Music"/>
+    <item drawable="noir_player" name="Noir Player"/>
     <item drawable="nostalgicflow" name="NostalgicFlow"/>
+    <item drawable="nuvio" name="Nuvio"/>
     <item drawable="paper_launcher" name="Paper Launcher"/>
+    <item drawable="playerpro" name="PlayerPro"/>
     <item drawable="qobuz_ywfoa7" name="Qobuz"/>
+    <item drawable="stockbit" name="Stockbit"/>
+    <item drawable="stremio" name="Stremio"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>
@@ -938,6 +950,7 @@
     <item drawable="airtel"/>
     <item drawable="airtime_rewards"/>
     <item drawable="aisle"/>
+    <item drawable="ajaib" name="Ajaib"/>
     <item drawable="ajio"/>
     <item drawable="ajmal"/>
     <item drawable="alan"/>
@@ -1019,6 +1032,7 @@
     <item drawable="androvid_pro"/>
     <item drawable="androxls"/>
     <item drawable="ango_icons"/>
+    <item drawable="anifam" name="AniFam"/>
     <item drawable="anime_slayer"/>
     <item drawable="anime_stickers"/>
     <item drawable="anime_witcher"/>
@@ -1980,6 +1994,7 @@
     <item drawable="cyberark_identity"/>
     <item drawable="cyberark_identity_internal"/>
     <item drawable="cyberark_mobile"/>
+    <item drawable="cyberpunk" name="Cyberpunk"/>
     <item drawable="cyrillic"/>
     <item drawable="cytus_ii"/>
     <category title="D"/>
@@ -3067,6 +3082,7 @@
     <item drawable="hdo_box"/>
     <item drawable="headi"/>
     <item drawable="headphones"/>
+    <item drawable="headscratch" name="Headscratch"/>
     <item drawable="headspace"/>
     <item drawable="headway"/>
     <item drawable="healico"/>
@@ -3352,6 +3368,7 @@
     <item drawable="ipc360"/>
     <item drawable="ipfs_lite"/>
     <item drawable="iplus"/>
+    <item drawable="ipot" name="IPOT"/>
     <item drawable="ipp"/>
     <item drawable="ippb_mobile"/>
     <item drawable="iptv"/>
@@ -3962,6 +3979,7 @@
     <item drawable="meizu_safe"/>
     <item drawable="meizu_videos"/>
     <item drawable="melodia_fm"/>
+    <item drawable="melody" name="Melody"/>
     <item drawable="melon_sandbox"/>
     <item drawable="melonds"/>
     <item drawable="meme_generator"/>
@@ -4242,6 +4260,7 @@
     <item drawable="musclebooster"/>
     <item drawable="musclewiki"/>
     <item drawable="musescore"/>
+    <item drawable="music_38zxdy" name="Music"/>
     <item drawable="music"/>
     <item drawable="music_android"/>
     <item drawable="music_bowers_and_wilkins"/>
@@ -4508,6 +4527,7 @@
     <item drawable="nobodies_murdercleaner"/>
     <item drawable="nofasel"/>
     <item drawable="noid"/>
+    <item drawable="noir_player" name="Noir Player"/>
     <item drawable="nokoprint"/>
     <item drawable="nomad_vpn"/>
     <item drawable="nomiai"/>
@@ -4588,6 +4608,7 @@
     <item drawable="nuri_ex_bitwala_"/>
     <item drawable="nutricash"/>
     <item drawable="nuts_vol_booster"/>
+    <item drawable="nuvio" name="Nuvio"/>
     <item drawable="nuyo_wifi"/>
     <item drawable="nv_player"/>
     <item drawable="nyt_games"/>
@@ -5038,6 +5059,7 @@
     <item drawable="play_peliculas"/>
     <item drawable="play_srf"/>
     <item drawable="player_de_musica" name="player_of_music"/>
+    <item drawable="playerpro" name="PlayerPro"/>
     <item drawable="playit"/>
     <item drawable="playmods"/>
     <item drawable="playpilot"/>
@@ -6033,6 +6055,7 @@
     <item drawable="stimuler"/>
     <item drawable="stitch_it_"/>
     <item drawable="stocard"/>
+    <item drawable="stockbit" name="Stockbit"/>
     <item drawable="stockpile"/>
     <item drawable="stocks_widget"/>
     <item drawable="stone_skipper_dash"/>
