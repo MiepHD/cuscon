@@ -1,1 +1,2 @@
 Added Horizon Nav, win, G2A, Mon e-ID
+Hi everyone, this update includes the new tab Custom Icon Mapping! You can use it to request that an already existing icon should be assigned to an app. Try it out now!
