@@ -76,6 +76,14 @@ process_request() {
             local display_name
             display_name=$(get_icon_display_name "$target_folder" "$item")
 
+            # --- Visuelle Konfliktanzeige ---
+            local conflict_path="$SCRIPT_DIR/../app/src/foss/res/drawable-nodpi/$item.webp"
+            local get_png="$target_folder/$item.png"
+            if [ -f "$get_png" ] && [ -f "$conflict_path" ]; then
+                python3 "$SCRIPT_DIR/show_conflict.py" "$get_png" "$conflict_path" &
+            fi
+            # -------------------------------
+
             echo -e "\nConflict: '$item' ($display_name)"
             echo "  1) Item is an update to an existing one [Category: Updated]"
             echo "  2) Rename item [Category: Added]"
