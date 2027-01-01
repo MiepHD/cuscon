@@ -11,8 +11,8 @@ android {
         applicationId 'com.froxot.cuscon'
         minSdkVersion rootProject.ext.MinSdk
         targetSdkVersion rootProject.ext.TargetSdk
-        versionCode 4129
-        versionName '4.1.2.9'
+        versionCode 4130
+        versionName '4.1.3.0'
         multiDexEnabled true
     }
 
@@ -77,8 +77,8 @@ java {
 }
 
 dependencies {
-	playImplementation 'com.github.MiepHD.candybar:library:3.23.0.11'
-	fossImplementation 'com.github.MiepHD.candybar-foss:library:3.23.0.11'
+	playImplementation 'com.github.MiepHD.candybar:library:3.24.0'
+	fossImplementation 'com.github.MiepHD.candybar-foss:library:3.24.0'
 }
 
 tasks.register('finishXMLs', Exec) {

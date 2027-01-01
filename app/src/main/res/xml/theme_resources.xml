@@ -7352,4 +7352,8 @@
     <AppIcon name="com.sonetro.music/com.sonetro.music.MainActivity" image="music_38zxdy"/>
     <AppIcon name="com.nuvio.app/com.nuvio.app.launcher.AppIconDefault" image="nuvio"/>
     <AppIcon name="com.samruston.todo/com.samruston.todo.MainActivity" image="headscratch"/>
+    <AppIcon name="ma.inwi.win/ma.inwi.noor.ui.launcher.LauncherActivity" image="win_atpj9m"/>
+    <AppIcon name="com.headunit.nav.public/com.headunit.launcher.MainActivity" image="horizon_nav"/>
+    <AppIcon name="ma.gov.dgsn.eid/com.idemia.portail_citoyen_android.activities.SplashActivity" image="_2778c15fe53174be00fda0b66498d748"/>
+    <AppIcon name="com.g2a.marketplace/com.g2a.marketplace.MainActivity" image="g2a_mm1vzw"/>
 </Theme>

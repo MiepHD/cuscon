@@ -7466,4 +7466,8 @@
     <item component="ComponentInfo{com.sonetro.music/com.sonetro.music.MainActivity}" drawable="music_38zxdy" />
     <item component="ComponentInfo{com.nuvio.app/com.nuvio.app.launcher.AppIconDefault}" drawable="nuvio" />
     <item component="ComponentInfo{com.samruston.todo/com.samruston.todo.MainActivity}" drawable="headscratch" />
+    <item component="ComponentInfo{ma.inwi.win/ma.inwi.noor.ui.launcher.LauncherActivity}" drawable="win_atpj9m" />
+    <item component="ComponentInfo{com.headunit.nav.public/com.headunit.launcher.MainActivity}" drawable="horizon_nav" />
+    <item component="ComponentInfo{ma.gov.dgsn.eid/com.idemia.portail_citoyen_android.activities.SplashActivity}" drawable="_2778c15fe53174be00fda0b66498d748" />
+    <item component="ComponentInfo{com.g2a.marketplace/com.g2a.marketplace.MainActivity}" drawable="g2a_mm1vzw" />
 </resources>

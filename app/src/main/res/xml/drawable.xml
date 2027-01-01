@@ -2,26 +2,10 @@
 <resources>
     <version>1</version>
     <category title="New Icons"/>
-    <item drawable="ajaib" name="Ajaib"/>
-    <item drawable="anifam" name="AniFam"/>
-    <item drawable="aroma" name="Aroma"/>
-    <item drawable="casse_o_player" name="Casse-o-player"/>
-    <item drawable="cyberpunk" name="Cyberpunk"/>
-    <item drawable="headscratch" name="Headscratch"/>
-    <item drawable="ipot" name="IPOT"/>
-    <item drawable="jabra_plus" name="Jabra Plus"/>
-    <item drawable="kasa" name="Kasa"/>
-    <item drawable="melody" name="Melody"/>
-    <item drawable="_d85d94fca2a47dc406c7b84d6c924f02" name="Mobiler EU Login"/>
-    <item drawable="music_38zxdy" name="Music"/>
-    <item drawable="noir_player" name="Noir Player"/>
-    <item drawable="nostalgicflow" name="NostalgicFlow"/>
-    <item drawable="nuvio" name="Nuvio"/>
-    <item drawable="paper_launcher" name="Paper Launcher"/>
-    <item drawable="playerpro" name="PlayerPro"/>
-    <item drawable="qobuz_ywfoa7" name="Qobuz"/>
-    <item drawable="stockbit" name="Stockbit"/>
-    <item drawable="stremio" name="Stremio"/>
+    <item drawable="g2a_mm1vzw" name="G2A"/>
+    <item drawable="horizon_nav" name="Horizon Nav"/>
+    <item drawable="_2778c15fe53174be00fda0b66498d748" name="Mon e-ID | هويتي الرقمية"/>
+    <item drawable="win_atpj9m" name="win"/>
     <category title="Folders"/>
     <item drawable="folder_blue"/>
     <item drawable="folder_dark_blue"/>
@@ -2784,6 +2768,7 @@
     <item drawable="fx"/>
     <item drawable="fyuse"/>
     <category title="G"/>
+    <item drawable="g2a_mm1vzw" name="G2A"/>
     <item drawable="g2a"/>
     <item drawable="g30"/>
     <item drawable="g7_taxi"/>
@@ -3175,6 +3160,7 @@
     <item drawable="horarios_feve"/>
     <item drawable="horarios_renfe"/>
     <item drawable="horarios_renfe_feve"/>
+    <item drawable="horizon_nav" name="Horizon Nav"/>
     <item drawable="horizon_kernel_flasher"/>
     <item drawable="horspiele"/>
     <item drawable="horzu"/>
@@ -4157,6 +4143,7 @@
     <item drawable="molotov"/>
     <item drawable="momento"/>
     <item drawable="momogram"/>
+    <item drawable="_2778c15fe53174be00fda0b66498d748" name="Mon e-ID | هويتي الرقمية"/>
     <item drawable="mon_compte"/>
     <item drawable="mon_cpf"/>
     <item drawable="mon_epargne"/>
@@ -7016,6 +7003,7 @@
     <item drawable="wikipedia"/>
     <item drawable="wikipedia_beta"/>
     <item drawable="wildberries"/>
+    <item drawable="win_atpj9m" name="win"/>
     <item drawable="win"/>
     <item drawable="windscribe"/>
     <item drawable="windy"/>
