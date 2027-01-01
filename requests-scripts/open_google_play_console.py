@@ -6,6 +6,7 @@ import sys
 import time
 import webbrowser
 import zipfile
+from collections import Counter
 
 URL = "https://play.google.com/console/u/0/developers/9102135194134726659/orders"
 DB_FILE = "orders_db.json"
@@ -125,50 +126,56 @@ for order_id, info in orders.items():
                 print(f"[!] Warnung: '{zip_path}' ist eine beschädigte ZIP-Datei.")
             except Exception as e:
                 print(f"[!] Fehler beim Lesen von '{zip_path}': {e}")
-    else:
-        print(f"[!] Keine passenden ZIP-Dateien für Order '{order_id}' gefunden.")
+        
+        info["files"] = contained_files
+        db_modified = True
+        
+        # Temporäre Werte für Interaktionsabfrage prüfen
+        requested = info.get("requested", 0)
+        totalavailable = info.get("totalavailable", 0)
 
-    info["files"] = contained_files
-    db_modified = True
-
-    # Temporäre Werte für Interaktionsabfrage prüfen
-    requested = info.get("requested", 0)
-    totalavailable = info.get("totalavailable", 0)
-
-    if (
-        totalavailable is not None
-        and requested is not None
-        and requested > totalavailable
-    ):
-        print("\n" + "=" * 60)
-        print(f"⚠️ LIMIT ÜBERSCHRITTEN BEI ORDER: {order_id}")
-        print(f"   Angefordert: {requested} | Erlaubt: {totalavailable}")
-        if matching_zips:
-            print(f"   Gefundene Archive: {', '.join(sorted(matching_zips))}")
-        print("=" * 60)
-
-        # Abfrage: Dateiliste anzeigen
-        show_files = input("Möchtest du die Liste der angefragten Dateien sehen? (j/n): ").strip().lower()
-        if show_files == 'j':
-            print(f"\nEnthaltene Dateien für Order '{order_id}' (ohne XML):")
-            if contained_files:
+        # 2. Prüfung auf Überschreitung
+        if (
+            totalavailable is not None
+            and requested is not None
+            and requested > totalavailable
+        ):
+            file_counts = Counter(contained_files)
+            unique_files = len(file_counts)
+            
+            print("\n" + "=" * 60)
+            print(f"⚠️ LIMIT ÜBERSCHRITTEN BEI ORDER: {order_id}")
+            print(f"   Angefordert: {requested} | Erlaubt: {totalavailable}")
+            
+            if unique_files <= totalavailable:
+                 print(f"   [!] HINWEIS: Wahrscheinlich Zählfehler! Es wurden {unique_files} eindeutige Dateien angefragt.")
+            
+            if matching_zips:
+                print(f"   Archive: {', '.join(sorted(matching_zips))}")
+            
+            # Abfrage: Dateiliste anzeigen
+            show_files = input("Möchtest du die vollständige Liste der angefragten Dateien sehen? (j/n): ").strip().lower()
+            if show_files == 'j':
+                print(f"\nEnthaltene Dateien für Order '{order_id}' (ohne XML):")
                 for idx, fname in enumerate(contained_files, 1):
                     print(f"  {idx}. {fname}")
-            else:
-                print("  (Keine übereinstimmenden Dateien gefunden)")
-            print()
+                print()
 
-        # Abfrage: Wert 'requested' manuell anpassen
-        change_req = input("Möchtest du 'requested' für diese Order manuell anpassen? (j/n): ").strip().lower()
-        if change_req == 'j':
-            while True:
-                new_val = input(f"Neuer Wert für 'requested' (aktuell {requested}): ").strip()
-                if new_val.isdigit():
-                    info["requested"] = int(new_val)
-                    print(f"[+] 'requested' für Order '{order_id}' wurde auf {info['requested']} gesetzt.")
-                    break
-                else:
-                    print("[!] Bitte eine gültige Ganzzahl eingeben.")
+            # Abfrage: Wert 'requested' manuell anpassen
+            change_req = input("Möchtest du 'requested' für diese Order manuell anpassen? (j/n): ").strip().lower()
+            if change_req == 'j':
+                while True:
+                    new_val = input(f"Neuer Wert für 'requested' (aktuell {requested}): ").strip()
+                    if new_val.isdigit():
+                        info["requested"] = int(new_val)
+                        print(f"[+] 'requested' für Order '{order_id}' wurde auf {info['requested']} gesetzt.")
+                        break
+                    else:
+                        print("[!] Bitte eine gültige Ganzzahl eingeben.")
+            print("=" * 60)
+    else:
+        # Hier wird bewusst nichts ausgegeben, wenn keine Zips gefunden wurden.
+        pass
 
 # 4. Abschließende Auswertung der Daten
 issues = []
