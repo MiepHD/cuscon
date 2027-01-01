@@ -26,12 +26,19 @@ map_existing_icons() {
             ((map_counter++))
         done
 
+        echo "o) Open folder"
+
         echo ""
         read -p "Select number to map (Just enter = Continue): " map_choice
 
         if [ -z "$map_choice" ]; then
             echo "-> Mapping finished."
             break
+        fi
+
+        if [[ "$map_choice" == "o" || "$map_choice" == "O" ]]; then
+            open_directory "$target_folder"
+            continue
         fi
 
         local selected_icon="${MAP_INDEX[$map_choice]}"
